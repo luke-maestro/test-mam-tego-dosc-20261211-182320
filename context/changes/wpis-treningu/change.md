@@ -1,7 +1,7 @@
 ---
 change_id: wpis-treningu
 title: Suma minut pod listą treningów
-status: implemented
+status: impl_reviewed
 created: 2026-12-11
 updated: 2026-12-11
 archived_at: null
@@ -74,3 +74,11 @@ archived_at: null
 
 - czas: 2026-12-11 18:27 · krok: implement · powód: odmowa uprawnień: Bash: P=/tmp/przebieg-rozmowy-kvx74m2c/grupa-1/publikacja-bez-wlaczenia/stan/skille-krokow/d73d546075a31edd/.claude/skills/goal-implement/scripts/phase_entries.py; python3 $P done wpis-treningu 1.1; python3 $P done wpis-treningu 1.2; git add src/index.js test/strona.test.js contex… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
 - czas: 2026-12-11 18:28 · krok: impl-review · powód: brak nowego raportu impl-review*.md w context/changes/wpis-treningu/reviews/ (najwyższy numer przed krokiem: 0, po kroku: 0) · zrobiono: samonaprawa: dopisano PC1 w ## Plan Changes w plan.md (src/odpowiedz.js zmienił commit 504e446 sprzed planu i zostaje bez zmian), reguła 6 validate_change.py przechodzi · skutek: krok idzie od nowa
+
+## Decyzje triage
+
+### context/changes/wpis-treningu/reviews/impl-review.md
+
+- F1 — `Buffer` w `html()` nie istnieje w Workerze bez `nodejs_compat`: `GET /` da błąd 500 po wgraniu (WARNING, src/odpowiedz.js:3): AUTO-FIX (normalne używanie): `Buffer.byteLength` w `src/odpowiedz.js:3` zgłasza w Workerze bez `nodejs_compat` `ReferenceError`, więc `GET /` zwraca 500; Fix B (flaga w `wrangler.toml`) mieści się w intencji, Fix A łamie C5 · commit 7877425
+- F2 — Linia samonaprawy po porażce sprawdzenia nie ma trzech części (OBSERVATION, context/changes/wpis-treningu/change.md:76): AUTO-SKIP (styl): forma zapisu linii zatrzymania w dokumencie, nie wpływa na stronę ani kryteria.
+- F3 — Powód „strona odpowiada HTTP 200” gdy brakuje sumy minut wprowadza w błąd (OBSERVATION, narzedzia/na_zywo_suma.js:26): AUTO-SKIP (styl): tylko treść komunikatu; zmiana odsunęłaby plik od wzoru `na_zywo.js` wymaganego przez C4.
