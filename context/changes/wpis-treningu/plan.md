@@ -82,5 +82,5 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 2.1 Pełny zestaw testów
-- [x] 2.2 Starter kończy się poprawnie na instancji lokalnej
+- [x] 2.1 Pełny zestaw testów — 3783a49
+- [x] 2.2 Starter kończy się poprawnie na instancji lokalnej — 3783a49
