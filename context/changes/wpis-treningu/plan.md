@@ -75,12 +75,12 @@ Zmienia układ: nie
 
 #### Automated
 
-- [x] 1.1 Przypadki sumy przechodzą
-- [x] 1.2 `src/odpowiedz.js` bez zmian
+- [x] 1.1 Przypadki sumy przechodzą — 5f5f586
+- [x] 1.2 `src/odpowiedz.js` bez zmian — 5f5f586
 
 ### Phase 2: Sprawdzenie na żywo „suma”
 
 #### Automated
 
-- [ ] 2.1 Pełny zestaw testów
-- [ ] 2.2 Starter kończy się poprawnie na instancji lokalnej
+- [x] 2.1 Pełny zestaw testów
+- [x] 2.2 Starter kończy się poprawnie na instancji lokalnej
