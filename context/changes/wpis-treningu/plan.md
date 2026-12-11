@@ -75,8 +75,8 @@ Zmienia układ: nie
 
 #### Automated
 
-- [ ] 1.1 Przypadki sumy przechodzą
-- [ ] 1.2 `src/odpowiedz.js` bez zmian
+- [x] 1.1 Przypadki sumy przechodzą
+- [x] 1.2 `src/odpowiedz.js` bez zmian
 
 ### Phase 2: Sprawdzenie na żywo „suma”
 
