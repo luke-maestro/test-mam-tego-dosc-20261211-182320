@@ -67,6 +67,11 @@ Zmienia układ: nie
 
 > Append-only. One entry per departure from the plan, written in the same commit as the phase. See `references/progress-format.md`.
 
+- **PC1 (Phase 1)**: `src/odpowiedz.js` zmienił commit 504e446, który leżał na gałęzi przed intencją i planem; kawałek go nie przerabia i plik zostaje bez zmian.
+  - **Why**: człowiek kazał dokończyć kawałek na istniejącej gałęzi i nie przerabiać tego, co już na niej jest; kryterium C5 pilnuje, że plik jest taki jak w 504e446.
+  - **Criteria**: C5
+  - **Files**: `src/odpowiedz.js`
+
 ## Progress
 
 > Convention: `- [ ]` pending, `- [x]` done. Append ` — <commit sha>` when a step lands. Do not rename step titles.
