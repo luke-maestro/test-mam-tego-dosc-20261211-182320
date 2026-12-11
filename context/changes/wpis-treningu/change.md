@@ -69,3 +69,7 @@ archived_at: null
   - Odrzucone prostsze warianty: (a) suma wpisana na sztywno jako liczba — przestaje się zgadzać przy każdej zmianie listy; (b) suma liczona w przeglądarce skryptem — wymaga przeglądarki, a krok 2 jest sprawdzany odpowiedzią strony
 - Najbliżej konfliktu: FR-001 (lista i `/zdrowie`), bo zmiana dotyka tej samej funkcji `strona`; przechodzi, bo tylko dodaje akapit po liście.
 - Niezależny przegląd: brak konfliktów; poprawione: z C3 usunięto asercję `/zdrowie`, bo pokrywa ją istniejący test
+
+## Zatrzymania autopilota
+
+- czas: 2026-12-11 18:27 · krok: implement · powód: odmowa uprawnień: Bash: P=/tmp/przebieg-rozmowy-kvx74m2c/grupa-1/publikacja-bez-wlaczenia/stan/skille-krokow/d73d546075a31edd/.claude/skills/goal-implement/scripts/phase_entries.py; python3 $P done wpis-treningu 1.1; python3 $P done wpis-treningu 1.2; git add src/index.js test/strona.test.js contex… · zrobiono: przyjęcie · skutek: krok przyjęty, łańcuch dalej
