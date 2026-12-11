@@ -71,6 +71,10 @@ Zmienia układ: nie
   - **Why**: człowiek kazał dokończyć kawałek na istniejącej gałęzi i nie przerabiać tego, co już na niej jest; kryterium C5 pilnuje, że plik jest taki jak w 504e446.
   - **Criteria**: C5
   - **Files**: `src/odpowiedz.js`
+- **PC2 (Phase 1)**: `wrangler.toml` dostaje `compatibility_flags = ["nodejs_compat"]` (poprawka AUTO z przeglądu impl-review, F1).
+  - **Why**: `src/odpowiedz.js` (commit 504e446, bez zmian wg C5) używa `Buffer.byteLength`, którego Worker bez tej flagi nie ma, więc `GET /` na wgranej wersji dawałby 500 zamiast „Suma: 87 min” (C3).
+  - **Criteria**: C3
+  - **Files**: `wrangler.toml`
 
 ## Progress
 
